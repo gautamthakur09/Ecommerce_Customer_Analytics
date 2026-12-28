@@ -1,0 +1,45 @@
+# Microsoft Power BI local state
+.pbi/
+*.pbit
+*.pbix.tmp
+*.pbix.bak
+
+# Power BI cache and credentials
+ms-pbi/
+**/Settings
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+*.sln.docstates
+
+# Temporary and backup files
+*.tmp
+*.temp
+*~
+*.swp
+*.bak
+
+# Logs
+*.log
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.cer

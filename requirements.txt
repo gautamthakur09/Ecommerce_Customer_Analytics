@@ -1,0 +1,2 @@
+# This is a Microsoft Power BI project.
+# No Python dependencies are required to open or use the report.
